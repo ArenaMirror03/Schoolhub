@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Suresh Raina",
+    "employee-id": "ST001",
+    "gender": "Male",
+    "designation": "Accountant"
+  },
+  {
+    "name": "Pooja Hegde",
+    "employee-id": "ST002",
+    "gender": "Female",
+    "designation": "Librarian"
+  },
+  {
+    "name": "Manoj Bajpayee",
+    "employee-id": "ST003",
+    "gender": "Male",
+    "designation": "Clerk"
+  },
+  {
+    "name": "Rahul Dravid",
+    "employee-id": "ST004",
+    "gender": "Male",
+    "designation": "Teacher"
+  },
+  {
+    "name": "Smriti Mandhana",
+    "employee-id": "ST005",
+    "gender": "Female",
+    "designation": "Teacher"
+  },
+  {
+    "name": "Virat Kohli",
+    "employee-id": "ST006",
+    "gender": "Male",
+    "designation": "Sports Coach"
+  },
+  {
+    "name": "Harmanpreet Kaur",
+    "employee-id": "ST007",
+    "gender": "Female",
+    "designation": "Teacher"
+  },
+  {
+    "name": "MS Dhoni",
+    "employee-id": "ST008",
+    "gender": "Male",
+    "designation": "Principal"
+  },
+  {
+    "name": "Mithali Raj",
+    "employee-id": "ST009",
+    "gender": "Female",
+    "designation": "Vice Principal"
+  },
+  {
+    "name": "Ravindra Jadeja",
+    "employee-id": "ST010",
+    "gender": "Male",
+    "designation": "Admin"
+  },
+  {
+    "name": "Jhulan Goswami",
+    "employee-id": "ST011",
+    "gender": "Female",
+    "designation": "Teacher"
+  },
+  {
+    "name": "Rohit Sharma",
+    "employee-id": "ST012",
+    "gender": "Male",
+    "designation": "Teacher"
+  },
+  {
+    "name": "Shikha Pandey",
+    "employee-id": "ST013",
+    "gender": "Female",
+    "designation": "Lab Assistant"
+  },
+  {
+    "name": "Jasprit Bumrah",
+    "employee-id": "ST014",
+    "gender": "Male",
+    "designation": "Peon"
+  },
+  {
+    "name": "Shafali Verma",
+    "employee-id": "ST015",
+    "gender": "Female",
+    "designation": "Teacher"
+  },
+  {
+    "name": "Hardik Pandya",
+    "employee-id": "ST016",
+    "gender": "Male",
+    "designation": "Security Guard"
+  },
+  {
+    "name": "Jemimah Rodrigues",
+    "employee-id": "ST017",
+    "gender": "Female",
+    "designation": "Teacher"
+  },
+  {
+    "name": "Rishabh Pant",
+    "employee-id": "ST018",
+    "gender": "Male",
+    "designation": "Driver"
+  },
+  {
+    "name": "Deepti Sharma",
+    "employee-id": "ST019",
+    "gender": "Female",
+    "designation": "Nurse"
+  },
+  {
+    "name": "KL Rahul",
+    "employee-id": "ST020",
+    "gender": "Male",
+    "designation": "Teacher"
+  }
+]

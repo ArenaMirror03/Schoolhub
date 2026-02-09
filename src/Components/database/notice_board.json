@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Math Olympiad Competition",
+    "author": "By Ms. Jackson",
+    "role": "(Math Teacher)",
+    "date": "04/18/2030",
+    "count": "325"
+  },
+  {
+    "id": 2,
+    "title": "Yearbook Photo Submissions Wanted",
+    "author": "By Yearbook Committee",
+    "role": null,
+    "date": "04/15/2030",
+    "count": "587"
+  },
+  {
+    "id": 3,
+    "title": "Reminder: School Play Auditions This Week",
+    "author": "By Mr. Rodriguez",
+    "role": "(Drama Teacher)",
+    "date": "04/12/2030",
+    "count": "1.2K"
+  },
+  {
+    "id": 4,
+    "title": "Lost and Found Overflowing!",
+    "author": "By School Administration",
+    "role": null,
+    "date": "04/10/2030",
+    "count": "492"
+  },
+  {
+    "id": 5,
+    "title": "Important Update: School Uniform Policy",
+    "author": "By Principal Smith",
+    "role": null,
+    "date": "04/09/2030",
+    "count": "192"
+  }
+]

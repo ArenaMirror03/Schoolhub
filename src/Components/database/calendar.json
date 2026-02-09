@@ -1,0 +1,22 @@
+{
+  "agenda": [
+    {
+      "time": "08:00 am",
+      "grade": "All Grade",
+      "title": "Homeroom & Announcement",
+      "color": "#CFCEFF4D"
+    },
+    {
+      "time": "10:00 am",
+      "grade": "Grade 3-5",
+      "title": "Math Review & Practice",
+      "color": "#FAE27C4D"
+    },
+    {
+      "time": "10:30 am",
+      "grade": "Grade 6-8",
+      "title": "Science Experiment & Discussion",
+      "color": "#C3EBFA4D"
+    }
+  ]
+}

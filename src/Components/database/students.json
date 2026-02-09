@@ -1,0 +1,95 @@
+[
+  {
+    "name": "Sumit",
+    "class": "10A",
+    "student-id": "S001",
+    "gender": "Male"
+  },
+  {
+    "name": "Vaishali",
+    "class": "10B",
+    "student-id": "S002",
+    "gender": "Female"
+  },
+  {
+    "name": "Megha",
+    "class": "11A",
+    "student-id": "S003",
+    "gender": "Female"
+  }
+  ,
+  {
+    "name": "Himanshi",
+    "class": "11A",
+    "student-id": "S004",
+    "gender": "Female"
+  }
+  ,
+  {
+    "name": "Mansi",
+    "class": "11A",
+    "student-id": "S005",
+    "gender": "Female"
+  }
+  ,
+  {
+    "name": "Riya",
+    "class": "11A",
+    "student-id": "S006",
+    "gender": "Female"
+  },
+  {
+    "name": "Mona",
+    "class": "11A",
+    "student-id": "S007",
+    "gender": "Female"
+  },
+  {
+    "name": "Nidhi",
+    "class": "11A",
+    "student-id": "S008",
+    "gender": "Female"
+  },
+  {
+    "name": "Divya Shree",
+    "class": "11A",
+    "student-id": "S009",
+    "gender": "Female"
+  },
+  {
+    "name": "Isha",
+    "class": "11A",
+    "student-id": "S010",
+    "gender": "Female"
+  },
+  {
+    "name": "Simmi",
+    "class": "11A",
+    "student-id": "S011",
+    "gender": "Female"
+  },
+  {
+    "name": "Mishthi",
+    "class": "11A",
+    "student-id": "S012",
+    "gender": "Female"
+  },
+  {
+    "name": "Garima",
+    "class": "11A",
+    "student-id": "S013",
+    "gender": "Female"
+  },
+  {
+    "name": "Vikram",
+    "class": "11A",
+    "student-id": "S014",
+    "gender": "Male"
+  },
+  {
+    "name": "Rahul Verma",
+    "class": "11A",
+    "student-id": "S015",
+    "gender": "Male"
+  }
+]

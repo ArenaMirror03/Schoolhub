@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "icon": "studentActivity1",
+    "icon_color": "blue",
+    "title": "Regional Robotics Champion",
+    "description": "Winning robots triumph in engineering challenge",
+    "time": "2 days ago"
+  },
+  {
+    "id": 2,
+    "icon": "studentActivity2",
+    "icon_color": "purple",
+    "title": "Won Regional Debate Competition",
+    "description": "Debate team's compelling arguments reach national stage",
+    "time": "10 hours ago"
+  },
+  {
+    "id": 3,
+    "icon": "studentActivity3",
+    "icon_color": "yellow",
+    "title": "2nd Place at Science State Fair",
+    "description": "Science Club claims silver at science showcase",
+    "time": "3 weeks ago"
+  }
+]

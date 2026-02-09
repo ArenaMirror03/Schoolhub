@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Amit Sharma",
+    "employee-id": "T001",
+    "gender": "Male"
+  },
+  {
+    "name": "Priya Patel",
+    "employee-id": "T002",
+    "gender": "Female"
+  },
+  {
+    "name": "Rajesh Kumar",
+    "employee-id": "T003",
+    "gender": "Male"
+  },
+  {
+    "name": "Sneha Gupta",
+    "employee-id": "T004",
+    "gender": "Female"
+  },
+  {
+    "name": "Vikram Singh",
+    "employee-id": "T005",
+    "gender": "Male"
+  },
+  {
+    "name": "Anjali Verma",
+    "employee-id": "T006",
+    "gender": "Female"
+  },
+  {
+    "name": "Lovely",
+    "employee-id": "T007",
+    "gender": "Male"
+  },
+  {
+    "name": "Gourav",
+    "employee-id": "T008",
+    "gender": "Male"
+  },
+  {
+    "name": "Atul",
+    "employee-id": "T009",
+    "gender": "Male"
+  },
+  {
+    "name": "Anmol",
+    "employee-id": "T010",
+    "gender": "Male"
+  },
+  {
+    "name": "Suman",
+    "employee-id": "T011",
+    "gender": "Female"
+  },
+  {
+    "name": "Himanshi",
+    "employee-id": "T012",
+    "gender": "Female"
+  },
+  {
+    "name": "Ritika",
+    "employee-id": "T013",
+    "gender": "Female"
+  },
+  {
+    "name": "Chanchal Hooda",
+    "employee-id": "T014",
+    "gender": "Female"
+  },
+  {
+    "name": "Kailash Singh",
+    "employee-id": "T016",
+    "gender": "Male"
+  }
+]

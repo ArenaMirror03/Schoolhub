@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Lila Ramirez",
+    "time": "9:00 AM",
+    "text": "Please ensure the monthly attendance report is accurate before the April 20th deadline.",
+    "badge": null
+  },
+  {
+    "id": 2,
+    "name": "Ms. Heather Morris",
+    "time": "10:15 AM",
+    "text": "Don't forget the staff training on digital tools scheduled for May 5th at 3 PM in the...",
+    "badge": 4
+  },
+  {
+    "id": 3,
+    "name": "Mr. Carl Jenkins",
+    "time": "2:00 PM",
+    "text": "Budget review meeting for the next fiscal year is on April 28th at 10 AM.",
+    "badge": null
+  },
+  {
+    "id": 4,
+    "name": "Officer Dan Brooks",
+    "time": "3:10 PM",
+    "text": "Review the updated security protocols effective May 1st. Familiarize yourself with...",
+    "badge": 2
+  },
+  {
+    "id": 5,
+    "name": "Ms. Tina Goldberg",
+    "time": "5:00 PM",
+    "text": "Reminder: Major IT system upgrade on May 8th from 1 PM to 4 PM.",
+    "badge": 6
+  }
+]

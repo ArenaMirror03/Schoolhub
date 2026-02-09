@@ -1,0 +1,202 @@
+[
+  {
+    "award-name": "Best Student of the Year",
+    "award-type": "Academic"
+  },
+  {
+    "award-name": "Best Teacher Award",
+    "award-type": "Performance"
+  },
+  {
+    "award-name": "Inter-School Debate Champion",
+    "award-type": "Co-curricular"
+  },
+  {
+    "award-name": "State Level Sports Winner",
+    "award-type": "Sports"
+  },
+  {
+    "award-name": "100% Attendance Award",
+    "award-type": "Discipline"
+  },
+  {
+    "award-name": "Science Fair Winner",
+    "award-type": "Academic"
+  },
+  {
+    "award-name": "Math Olympiad Gold Medal",
+    "award-type": "Academic"
+  },
+  {
+    "award-name": "Best Artist Award",
+    "award-type": "Arts"
+  },
+  {
+    "award-name": "Best Singer Award",
+    "award-type": "Music"
+  },
+  {
+    "award-name": "Best Dancer Award",
+    "award-type": "Dance"
+  },
+  {
+    "award-name": "Most Improved Student",
+    "award-type": "Academic"
+  },
+  {
+    "award-name": "Student of the Month",
+    "award-type": "General"
+  },
+  {
+    "award-name": "Teacher of the Month",
+    "award-type": "Performance"
+  },
+  {
+    "award-name": "Best Class Monitor",
+    "award-type": "Leadership"
+  },
+  {
+    "award-name": "Eco-Club Champion",
+    "award-type": "Environment"
+  },
+  {
+    "award-name": "Best Programmer",
+    "award-type": "Technology"
+  },
+  {
+    "award-name": "Robotics Competition Winner",
+    "award-type": "Technology"
+  },
+  {
+    "award-name": "Best Orator",
+    "award-type": "Co-curricular"
+  },
+  {
+    "award-name": "Spelling Bee Champion",
+    "award-type": "Academic"
+  },
+  {
+    "award-name": "Quiz Competition Winner",
+    "award-type": "Academic"
+  },
+  {
+    "award-name": "Best Goalkeeper",
+    "award-type": "Sports"
+  },
+  {
+    "award-name": "Best Batsman",
+    "award-type": "Sports"
+  },
+  {
+    "award-name": "Best Bowler",
+    "award-type": "Sports"
+  },
+  {
+    "award-name": "Best Athlete",
+    "award-type": "Sports"
+  },
+  {
+    "award-name": "Chess Champion",
+    "award-type": "Sports"
+  },
+  {
+    "award-name": "Best Drama Performance",
+    "award-type": "Arts"
+  },
+  {
+    "award-name": "Best Script Writer",
+    "award-type": "Arts"
+  },
+  {
+    "award-name": "Best Photographer",
+    "award-type": "Arts"
+  },
+  {
+    "award-name": "Social Service Award",
+    "award-type": "Community"
+  },
+  {
+    "award-name": "Young Scientist Award",
+    "award-type": "Academic"
+  },
+  {
+    "award-name": "Literature Award",
+    "award-type": "Academic"
+  },
+  {
+    "award-name": "History Buff Award",
+    "award-type": "Academic"
+  },
+  {
+    "award-name": "Geography Genius",
+    "award-type": "Academic"
+  },
+  {
+    "award-name": "Computer Whiz",
+    "award-type": "Technology"
+  },
+  {
+    "award-name": "Best Project",
+    "award-type": "Academic"
+  },
+  {
+    "award-name": "Most Disciplined Student",
+    "award-type": "Discipline"
+  },
+  {
+    "award-name": "Punctuality Award",
+    "award-type": "Discipline"
+  },
+  {
+    "award-name": "Cleanliness Award",
+    "award-type": "Hygiene"
+  },
+  {
+    "award-name": "Best Handwriting",
+    "award-type": "Skills"
+  },
+  {
+    "award-name": "Creative Writing Award",
+    "award-type": "Skills"
+  },
+  {
+    "award-name": "Best Volunteer",
+    "award-type": "Community"
+  },
+  {
+    "award-name": "Leadership Excellence",
+    "award-type": "Leadership"
+  },
+  {
+    "award-name": "Team Spirit Award",
+    "award-type": "Sports"
+  },
+  {
+    "award-name": "Fair Play Award",
+    "award-type": "Sports"
+  },
+  {
+    "award-name": "Innovation Award",
+    "award-type": "Technology"
+  },
+  {
+    "award-name": "Best Debater",
+    "award-type": "Co-curricular"
+  },
+  {
+    "award-name": "Best Anchor",
+    "award-type": "Co-curricular"
+  },
+  {
+    "award-name": "Cultural Ambassador",
+    "award-type": "Culture"
+  },
+  {
+    "award-name": "Best Reader",
+    "award-type": "Library"
+  },
+  {
+    "award-name": "Library Volunteer Award",
+    "award-type": "Library"
+  }
+]

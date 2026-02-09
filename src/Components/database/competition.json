@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Annual Science Fair",
+    "type": "Academic",
+    "participants": 50
+  },
+  {
+    "name": "Inter-School Sports Meet",
+    "type": "Sports",
+    "participants": 120
+  },
+  {
+    "name": "Coding Challenge 2026",
+    "type": "Technology",
+    "participants": 35
+  }
+]

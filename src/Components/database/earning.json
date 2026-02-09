@@ -1,0 +1,19 @@
+{
+
+	"monthly": [
+		{ "month": "Jan", "income": 600000, "expense": 400000 },
+		{ "month": "Feb", "income": 850000, "expense": 550000 },
+		{ "month": "Mar", "income": 580000, "expense": 350000 },
+		{ "month": "Apr", "income": 650000, "expense": 450000 },
+		{ "month": "May", "income": 820000, "expense": 550000 },
+		{ "month": "Jun", "income": 900000, "expense": 400000 },
+		{ "month": "Jul", "income": 820000, "expense": 450000 },
+		{ "month": "Aug", "income": 900000, "expense": 350000 },
+		{ "month": "Sep", "income": 837000, "expense": 500000 },
+		{ "month": "Oct", "income": 920000, "expense": 600000 },
+		{ "month": "Nov", "income": 650000, "expense": 320000 },
+		{ "month": "Dec", "income": 950000, "expense": 650000 }
+	]
+}
+
+
